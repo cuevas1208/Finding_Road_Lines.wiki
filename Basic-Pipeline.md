@@ -8,6 +8,8 @@
 This project can successfully identify and draw the road lane lines from a images or video of a first person car view. The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows.
 </p>
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dwBB7Lm8X_0/0.jpg)](https://www.youtube.com/watch?v=dwBB7Lm8X_0)
+
 <h2 id="White color selection">White color selection</h2>
 <a href="https://ibb.co/dectvk"><img src="https://preview.ibb.co/bUADvk/00white_Mask.png" alt="00white_Mask" border="0"></a>
 <h2 id="Yellow color selection">Yellow color selection</h2>
