@@ -5,7 +5,11 @@
 <p></p>
 
 <p>
-This project can successfully identify and draw the road lane lines from a images or video of a first person car view. The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows.
+This pipeline can successfully identify lane lines in a variety of conditions, including changing road surfaces, curved roads, and variable lighting from images or video of a first person car view.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qK5IbYXf1VM/0.jpg)](https://www.youtube.com/watch?v=qK5IbYXf1VM)
+
+The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows.
 
 The steps of this project are the following:
 
