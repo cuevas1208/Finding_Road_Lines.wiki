@@ -81,7 +81,7 @@ To calculate the vehicle position with respect to the center, I had to calculate
 
 To calculate the radius of the curvature used np.polyfit() to obtain the coefficient of the curvature. The formula for the  radius of curvature can be found here.
 
-The code for my perspective transform includes appears in file LaneCurvature.ipynb under the heading ”Measuring Curvature”.
+The code for my perspective transform includes appears in file drawLineFunctions_adv.py under the heading ”Measuring Curvature”.
 </p>
 <h2 id="Hough Transform">Output image</h2>
 <a href="https://ibb.co/keB3y5"><img src="https://preview.ibb.co/c4wE5k/image01.png" alt="image01" border="0"></a>
