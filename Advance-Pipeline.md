@@ -26,7 +26,7 @@ The steps of this project are the following:
 <h2 id="Image Calibration">Image Calibration</h2>
 
 </p>
-Using the calibration chessboard images provided in the repository Code is under (camera_calibration.ipynb)
+Using the calibration chessboard images provided in the repository Code is under (camera_calibration.py)
 Step through the all the chest images and search for chessboard corners. I first set the image to black to grayscale, and then looked for the chessboard corners 
 
     # Find the chessboard corners
@@ -45,7 +45,7 @@ cv2.undistort(img, mtx, dist, None, mtx) was used to undistort the image
 </p>
 <a href="https://ibb.co/epiGJ5"><img src="https://preview.ibb.co/fMKqd5/image00.png" alt="image00" border="0"></a>
 <p>
-I used color  HSV ‘V’ channel, HLS ‘S’ channel, x gradient threshold, and  x gradient threshold to generate a binary image (thresholding calls are in LaneCurvature.ipynb and functions are in gradient_threshold.py). Here's an example of my output for this step:
+I used color  HSV ‘V’ channel, HLS ‘S’ channel, x gradient threshold, and  x gradient threshold to generate a binary image (thresholding calls are in gradient_threshold.py). Here's an example of my output for this step:
 </p>
 <h2 id=" Thresholded binary image">Thresholded binary image</h2>
 <a href="https://ibb.co/hvkJWQ"><img src="https://preview.ibb.co/nfFwJ5/image05.png" alt="image05" border="0"></a>
