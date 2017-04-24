@@ -21,5 +21,5 @@ It detects the road line segments, then extrapolate them and draw them onto the 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qK5IbYXf1VM/0.jpg)](https://www.youtube.com/watch?v=qK5IbYXf1VM)
 
 <p></p>
-<p> This pipeline detects lane lines in a variety of conditions, including changing road surfaces, curved roads, and variable lighting. It contains a series of functions using polynomial fits, and splines that can help identify, draw and Measure Curvature of the road lane lines from images and video. It successfully identify road lines by using a histogram that was generated along all the columns in the lower half Lane-line pixels sliding windows and fit a polynomial.
+<p> This pipeline detects lane lines in a variety of conditions, including changing road surfaces, curved roads, and variable lighting. It contains a series of functions using polynomial fits, and splines that can help identify, draw and Measure Curvature of the road lane lines from images and video. It successfully identify road lines using histogram along all the columns in the lower half of a perspective transform image, sliding windows and fit a polynomial.
 </p>
