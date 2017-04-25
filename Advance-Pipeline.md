@@ -9,9 +9,8 @@ This pipeline can successfully identify lane lines in a variety of conditions, i
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/qK5IbYXf1VM/0.jpg)](https://www.youtube.com/watch?v=qK5IbYXf1VM)
 
-The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows.
+The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows:
 
-Pipeline steps:
 * Compute the camera calibration matrix and distortion coefficients given a set of chessboard images.
 * Apply a distortion correction to raw images.
 * Use color transforms, gradients, etc., to create a thresholded binary image.
