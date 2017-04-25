@@ -1,8 +1,4 @@
-<body>
-  <h1> Welcome to the Finding Road Lines!
-  </h1>
-  <div class="entry">
-<p></p>
+
 
 <p>
 This project can successfully identify and draw the road lane lines from a images or video of a first person car view. The pipeline shows a series of computer vision techniques to identify and draw the road lane lines as follows.
