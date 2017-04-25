@@ -1,8 +1,3 @@
-<body>
-  <h1> Welcome to the Finding Road Lines!
-  </h1>
-  <div class="entry">
-<p></p>
 
 <p>
 This pipeline can successfully identify lane lines in a variety of conditions, including changing road surfaces, curved roads, and variable lighting from images or video of a first person car view.
